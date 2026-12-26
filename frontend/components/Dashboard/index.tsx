@@ -1,0 +1,1 @@
+export default function Dashboard({title,subtitle,children}:any){return <div className="page"><div className="layout"><div></div><main className="main" style={{gridColumn:"1/-1"}}><div className="titleRow"><div><h1 style={{margin:"0 0 6px"}}>{title}</h1><p className="muted" style={{margin:0}}>{subtitle}</p></div></div>{children}</main></div></div>}

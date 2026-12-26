@@ -1,0 +1,1 @@
+import {Router} from "express";import {protect,authorize} from "../middleware/auth.js";import {createRequest,myRequests,updateRequest} from "../controllers/requestController.js";const r=Router();r.use(protect);r.post("/",authorize("student"),createRequest);r.get("/mine",myRequests);r.patch("/:id",authorize("mentor"),updateRequest);export default r;

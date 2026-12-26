@@ -1,0 +1,10 @@
+import {Router} from "express";
+import {login,register,verifyEmail,resendVerification,forgotPassword,resetPassword} from "../controllers/authController.js";
+const r=Router();
+r.post("/register",register);
+r.post("/verify-email",verifyEmail);
+r.post("/resend-verification",resendVerification);
+r.post("/forgot-password",forgotPassword);
+r.post("/reset-password",resetPassword);
+r.post("/login",login);
+export default r;

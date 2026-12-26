@@ -1,0 +1,1 @@
+import {Router} from "express";import {protect,authorize} from "../middleware/auth.js";import {createResource,listResources} from "../controllers/resourceController.js";const r=Router();r.get("/",protect,listResources);r.post("/",protect,authorize("mentor"),createResource);export default r;

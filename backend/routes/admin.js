@@ -1,0 +1,1 @@
+import {Router} from "express";import {protect,authorize} from "../middleware/auth.js";import {stats,users,verifyMentor} from "../controllers/adminController.js";const r=Router();r.use(protect,authorize("admin"));r.get("/stats",stats);r.get("/users",users);r.patch("/verify/:id",verifyMentor);export default r;
